@@ -1,0 +1,18 @@
+# orca.yaml — modelo genérico. Substitua os <A DEFINIR POR PROJETO> antes de commitar no projeto.
+# Chaves aceitas: https://github.com/stablyai/orca/blob/main/docs/site/content/docs/model/orca-yaml.mdx
+# Atenção: chave duplicada ou YAML inválido faz o Orca ignorar o arquivo INTEIRO.
+scripts:
+  setup: |
+    echo "<A DEFINIR POR PROJETO: comando de instalação de dependências>"
+  archive: |
+    echo "Workspace arquivada"
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Agent            # sem command: o agente lançado usa esta aba
+  - title: Git status
+    command: git status --short
+  - title: Testes
+    command: 'echo "<A DEFINIR POR PROJETO: comando de teste>"'
+worktree:
+  sharedDirectories:        # precisam existir e estar no .gitignore do checkout primário
+    - .cache                # <A DEFINIR POR PROJETO>

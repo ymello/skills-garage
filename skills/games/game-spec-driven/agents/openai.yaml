@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Spec-Driven"
+  short_description: "Specs, protótipos e validação para desenvolvimento de games"
+  default_prompt: "Use $game-spec-driven para transformar esta ideia de jogo em uma entrega pequena, jogável e verificável."

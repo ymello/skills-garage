@@ -1,0 +1,4 @@
+# Arquivos gitignored COPIADOS para cada worktree nova (caminhos literais; sem glob/negação)
+# <A DEFINIR POR PROJETO: ajuste a lista>
+.env
+.env.local

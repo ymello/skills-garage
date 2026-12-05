@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brandkit HTML"
+  short_description: "Brandkits editoriais com tokens, guias e downloads"
+  default_prompt: "Use $html-brandkit para criar um brandkit HTML com a identidade e os materiais desta marca, seguindo o método editorial desta skill."
